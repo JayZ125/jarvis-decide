@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+
+# Personal data — NEVER commit these
+decisions.json
+portfolio.json
+*.bak
+*.tmp
+
+# Editor / OS
+.DS_Store
+.vscode/
+.idea/
+*.swp
+*~
